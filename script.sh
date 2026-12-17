@@ -8,7 +8,7 @@ sudo apt install nodejs
 sudo apt install npm
 
 #clone project from git
-git clone 
+git clone https://github.com/ROLEX1-7/ubuntu-nodejs-presets.git
 
 #cd to folder
 cd /home/ubuntu/project
