@@ -1,3 +1,5 @@
+#!/bin/bash
+
 #update ubuntu machine
 sudo apt update -y
 
