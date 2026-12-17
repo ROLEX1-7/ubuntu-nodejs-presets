@@ -17,4 +17,4 @@ cd /home/ubuntu/project
 sudo npm install 
 
 #start server
-sudo npx pm2 start index.js
+sudo npx pm2 start app.js
